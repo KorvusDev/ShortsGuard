@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ShortsGuard</string>
+    <string name="service_description">Detecta Shorts, Reels y TikTok y te devuelve a la pantalla principal de la app.</string>
+</resources>
